@@ -1,0 +1,17 @@
+.git
+.github
+**/node_modules
+**/.next
+**/.gradle
+**/build
+**/dist
+**/local.properties
+**/.env*
+**/*.jks
+**/*.keystore
+**/*.p12
+**/*.dpapi
+**/*.pem
+**/coverage
+_final_desktop_screenshots
+**/docker-artifacts
