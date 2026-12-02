@@ -6,7 +6,7 @@ Choose which YouTube surfaces to hide: home recommendations, related videos, Sho
 
 ## Release status
 
-Candidate **3.1.0**; previous version **3.0.3** confirmed from the actual Google update-service package. Upload/submission/publication have not occurred. See [release notes](CHANGELOG.md).
+Candidate **3.2.0** is in [main](https://github.com/flegardev/YouTube-focus/pull/6). The last version independently retrieved from Google's update service was **3.0.3**. Store submission and publication of **3.2.0** remain unverified. See the [release notes](CHANGELOG.md).
 
 The complete extension is in **`extension/`**. The TypeScript modules in `src/` are retained separately and are not the extension entry point. Full historical source was recovered from PR #1, rather than replacing the product with the incomplete module library.
 
@@ -55,4 +55,4 @@ Test fixtures only; these screenshots do not represent real user activity.
 
 Choose your view. Keep your intention. Popup view/session navigation; compact preset-first layout; up to ten named presets; reversible five-minute hiding pause with automatic return; keyboard timer correction; light and dark appearances.
 
-[Product and release limits](docs/flagship/PRODUCT.md) · [Research](docs/flagship/RESEARCH.md) · [Store material draft](docs/flagship/STORE_MATERIALS.md). This candidate has not been submitted or published.
+[Product and release limits](docs/flagship/PRODUCT.md) · [Research](docs/flagship/RESEARCH.md) · [Store material draft](docs/flagship/STORE_MATERIALS.md).
