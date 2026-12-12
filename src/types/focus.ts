@@ -38,7 +38,7 @@ export type FeedBlockRule = z.infer<typeof FeedBlockRuleSchema>;
  * Single Focus Session Entity
  */
 export const FocusSessionSchema = z.object({
-  id: z.string().uuid(),
+  id: z.guid(),
   title: z.string().min(1),
   targetDurationMinutes: z.number().int().min(1).max(300),
   elapsedSeconds: z.number().int().min(0),
