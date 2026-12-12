@@ -1,5 +1,15 @@
 # YouTube Focus Mode
 
+A browser extension with distraction controls, themes and a timed soft lock.
+
+[Release and store status](#release-status) · [Screenshots](#screenshots) · [FlegarDev portfolio](https://flegardev-portfolio.vercel.app/)
+
+## Project status
+
+Start with the documented unpacked extension for development and use the release notes to identify which changes belong to the Store package and the newer source candidate.
+
+Source entry points are organized in `extension`, `docs`, `tests`. See [security reporting](SECURITY.md) for sensitive findings.
+
 Choose which YouTube surfaces to hide: home recommendations, related videos, Shorts, comments and end-screen cards. Use Classic, Intentional watching or Study presets, a timed soft lock and light/dark themes.
 
 [Chrome Web Store](https://chromewebstore.google.com/detail/feineenlljealpgoohilfdfmocmceohk) · [Repository](https://github.com/flegardev/YouTube-focus)
